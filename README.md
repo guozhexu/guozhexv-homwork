@@ -11,3 +11,6 @@ teacher Du homewowork
 
 ## 目标
 坚持记录，勤于练习，打好基础，提升自己的编程能力。
+# guozhexu-homework
+This repository is for the GitHub homework.
+I learn how to create a repository and submit files on GitHub.
